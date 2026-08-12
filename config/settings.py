@@ -24,7 +24,7 @@ SECRET_KEY = '7vQ9mK2xR8pL4zN6wT1yH5cD9sF3aJ8uB6eG2nX7qP4rZ9wL5cT2mK8'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
-ALLOWED_HOSTS = ["127.0.0.1", "localhost"]
+ALLOWED_HOSTS = ["127.0.0.1", "localhost", ".onrender.com"]
 
 
 # Application definition
